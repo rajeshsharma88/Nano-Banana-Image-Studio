@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Studio",
+  "description": "An AI-powered image generation and editing suite utilizing Google's Gemini API. Generate images from text prompts, upload your own photos, and apply over 50 unique transformations and styles, from professional headshots and landscape design to artistic stylization and meme creation.",
+  "requestFramePermissions": []
+}
